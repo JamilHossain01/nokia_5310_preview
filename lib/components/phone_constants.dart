@@ -110,5 +110,20 @@ class PhoneConstants {
       name: 'Hash Key (#)',
       functionDescription: 'Types #, changes text case, toggles silent mode.',
     ),
+    ButtonDefinition(
+      id: 'musicPrev',
+      name: 'Previous Track',
+      functionDescription: 'Skips to the previous music track.',
+    ),
+    ButtonDefinition(
+      id: 'musicPlay',
+      name: 'Play/Pause',
+      functionDescription: 'Toggles music playback.',
+    ),
+    ButtonDefinition(
+      id: 'musicNext',
+      name: 'Next Track',
+      functionDescription: 'Skips to the next music track.',
+    ),
   ];
 }

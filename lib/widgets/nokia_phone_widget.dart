@@ -63,11 +63,11 @@ class NokiaPhoneWidgetState extends State<NokiaPhoneWidget> with TickerProviderS
         double phoneWidth = maxWidth * 0.85;
         if (phoneWidth > 450) phoneWidth = 450;
 
-        double phoneHeight = phoneWidth * 2.2;
+        double phoneHeight = phoneWidth * 2.1;
         
         if (phoneHeight > maxHeight * 0.95) {
           phoneHeight = maxHeight * 0.95;
-          phoneWidth = phoneHeight / 2.2;
+          phoneWidth = phoneHeight / 2.1;
         }
 
         final Size phoneSize = Size(phoneWidth, phoneHeight);

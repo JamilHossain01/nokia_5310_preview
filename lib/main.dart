@@ -11,7 +11,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Nokia 105 Replica',
+      title: 'Nokia 5310 Replica',
       theme: ThemeData.dark(),
       debugShowCheckedModeBanner: false,
       home: const Scaffold(
